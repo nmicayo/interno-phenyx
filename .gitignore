@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+
+# SvelteKit
+.svelte-kit/
+build/
+.output/
+dist/
+
+# Vite
+.vite/
+vite.config.js.timestamp-*
+vite.config.ts.timestamp-*
+
+# Prisma
+prisma/generated/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude Code
+.claude/
+skills/
+
+# Logs
+*.log
+*.stderr.log
+*.stdout.log
